@@ -1,7 +1,8 @@
 # Research: Heterogeneous Edge-AI Drone Swarm (IEEE ICCECE '26)
 
 **Paper ID:** 568
-**Status:** Accepted for Publication
+**Status:** Accepted for Publication  ![Scout   Mule](https://github.com/user-attachments/assets/ef93ec62-20d2-4755-a21c-9ab10c62172f)
+
 **Hardware:** Custom Quadcopter (Scout) + Hexacopter (Delivery)
 **Controller:** Pixhawk 6c (PX4 Autopilot v1.14)
 **Compute:** NVIDIA Jetson Orin Nano (Ubuntu 20.04, JetPack 5.1)
